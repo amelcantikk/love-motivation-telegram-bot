@@ -1,0 +1,31 @@
+{
+  "name": "bot-bpkp-sumbar",
+  "version": "3.0.0",
+  "description": "Bot WhatsApp untuk layanan informasi BPKP Perwakilan Provinsi Sumatera Barat - Phase 3",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "bpkp",
+    "chatbot"
+  ],
+  "author": "PKL BPKP Sumbar",
+  "license": "ISC",
+  "dependencies": {
+    "@hapi/boom": "^10.0.0",
+    "@whiskeysockets/baileys": "^6.6.0",
+    "googleapis": "^118.0.0",
+    "node-cron": "^3.0.3",
+    "pdfkit": "^0.13.0",
+    "pino": "^8.0.0",
+    "qrcode-terminal": "^0.12.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}

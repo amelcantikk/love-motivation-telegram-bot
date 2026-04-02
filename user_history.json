@@ -1,0 +1,136 @@
+{
+  "17407636693061": [
+    {
+      "timestamp": "2026-04-01T07:57:31.235Z",
+      "type": "perjalanan",
+      "idCS": "195945-2",
+      "nominal": "5.760.000",
+      "tahun": 2026
+    },
+    {
+      "timestamp": "2026-04-01T07:56:31.718Z",
+      "type": "tunjangan",
+      "queryType": "annual",
+      "nip": "196610191987031001",
+      "noRekening": "4995",
+      "tahun": 2026,
+      "total": 6305000
+    },
+    {
+      "timestamp": "2026-04-01T07:55:20.343Z",
+      "type": "tunjangan",
+      "queryType": "single",
+      "bulan": "2",
+      "nip": "196610191987031001",
+      "noRekening": "4995",
+      "total": 2135600
+    },
+    {
+      "timestamp": "2026-03-30T03:32:37.259Z",
+      "type": "perjalanan",
+      "idCS": "201566-1",
+      "nominal": "10.651.000",
+      "tahun": 2026
+    },
+    {
+      "timestamp": "2026-03-30T03:31:46.516Z",
+      "type": "tunjangan",
+      "queryType": "single",
+      "bulan": "3",
+      "nip": "198701122008012001",
+      "noRekening": "3800",
+      "total": 3770526
+    },
+    {
+      "timestamp": "2026-03-27T07:42:44.363Z",
+      "type": "perjalanan",
+      "idCS": "135212-1",
+      "nominal": "510.000",
+      "tahun": 2026
+    },
+    {
+      "timestamp": "2026-03-27T07:41:25.098Z",
+      "type": "perjalanan",
+      "idCS": "196512-2",
+      "nominal": "9.325.000",
+      "tahun": 2026
+    },
+    {
+      "timestamp": "2026-03-27T07:34:47.302Z",
+      "type": "perjalanan",
+      "idCS": "196210-1",
+      "nominal": "0",
+      "tahun": 2026
+    },
+    {
+      "timestamp": "2026-03-27T07:34:09.469Z",
+      "type": "tunjangan",
+      "queryType": "annual",
+      "nip": "196610191987031001",
+      "noRekening": "4995",
+      "tahun": 2026,
+      "total": 6305000
+    },
+    {
+      "timestamp": "2026-03-27T07:33:16.148Z",
+      "type": "tunjangan",
+      "queryType": "range",
+      "bulanAwal": "1",
+      "bulanAkhir": "3",
+      "nip": "196610191987031001",
+      "noRekening": "4995",
+      "total": 6305000
+    },
+    {
+      "timestamp": "2026-03-27T07:31:16.355Z",
+      "type": "tunjangan",
+      "queryType": "single",
+      "bulan": "3",
+      "nip": "196610191987031001",
+      "noRekening": "4995",
+      "total": 2033800
+    },
+    {
+      "timestamp": "2026-03-27T06:50:39.664Z",
+      "type": "perjalanan",
+      "idCS": "197529-2",
+      "nominal": "0",
+      "tahun": 2026
+    },
+    {
+      "timestamp": "2026-03-27T06:49:33.931Z",
+      "type": "perjalanan",
+      "idCS": "196870-1",
+      "nominal": "0",
+      "tahun": 2026
+    },
+    {
+      "timestamp": "2026-03-27T06:48:56.220Z",
+      "type": "tunjangan",
+      "queryType": "annual",
+      "nip": "196610191987031001",
+      "noRekening": "4995",
+      "tahun": 2026,
+      "total": 6305000
+    },
+    {
+      "timestamp": "2026-03-27T06:48:02.672Z",
+      "type": "tunjangan",
+      "queryType": "range",
+      "bulanAwal": "1",
+      "bulanAkhir": "3",
+      "nip": "196610191987031001",
+      "noRekening": "4995",
+      "total": 6305000
+    },
+    {
+      "timestamp": "2026-03-27T06:47:29.919Z",
+      "type": "tunjangan",
+      "queryType": "single",
+      "bulan": "3",
+      "nip": "196610191987031001",
+      "noRekening": "4995",
+      "total": 2033800
+    }
+  ]
+}
